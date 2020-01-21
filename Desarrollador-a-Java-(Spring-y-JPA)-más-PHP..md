@@ -48,7 +48,7 @@ Si ademas de lo anterior tienes conocimientos en algo de lo siguiente pues de lu
 - Experiencia en metodologías como **TDD**.
 - Patrones de **diseño y refactorización**.
 - Conocimientos en webservices, API’s.
-- Bases de datos **NoSQL** ( Redis, ElasticSearch)
+- Bases de datos **NoSQL** ( MongoDB, Redis, ElasticSearch)
 - Sistemas de colas ( RabbitMQ )
 - Experiencia desarrollando **tests**.
 
