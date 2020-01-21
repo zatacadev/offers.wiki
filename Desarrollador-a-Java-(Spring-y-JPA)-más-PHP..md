@@ -55,7 +55,7 @@ No son necesarios **estudios mínimos**, buscamos gente que le **apasione** la p
 
 Queremos seguir mejorando la forma en la que hacemos las cosas, y para ello necesitamos que cada trabajador aporte su granito de arena.
 
-!Estamos en busca de la **auto gestión** y la **excelencia**!
+Estamos en busca de la **auto gestión** y la **excelencia**
 
 ![Neeerd](https://media.giphy.com/media/phGElmSM4P0sg/giphy.gif)
 
