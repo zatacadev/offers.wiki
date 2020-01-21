@@ -6,38 +6,42 @@ Nuestro crecimiento ha sido progresivo, pero este último año 2019 ha sido el q
 
 Principalmente nos centramos en el desarrollo de productos propios, aunque en algunas ocasiones ofrecemos **consultoría** para algunas empresas externas. 
 
+![Holaaa](https://media.giphy.com/media/ASd0Ukj0y3qMM/giphy.gif)
 ## ¿Qué harás?
 
-El foco del día a día estará puesto en el desarrollo y mantenimiento de nuevas funcionalidades, y la resolución de problemas en equipo. 
+El foco del día a día estará puesto en el **desarrollo y mantenimiento** de nuevas funcionalidades, y la resolución de problemas en equipo. 
 
-El proyecto dónde estarás se encarga de gestionar las operaciones en el Mercado Continuo de la Electricidad para un importante número de empresas. El proyecto se basa en un backend con Spring + JPA, un frontend en Vue.js y BBDD en PostgreSQL.
+El proyecto dónde estarás se encarga de gestionar las operaciones en el Mercado Continuo de la Electricidad para un importante número de empresas. El proyecto se basa en un backend con **Spring + JPA**, un frontend en **Vue.js** y BBDD en **PostgreSQL**.
 
-También tenemos una parte de las funcionalidades desarrolladas en PHP, asique si aparte de Java tienes conocimientos en PHP, un punto a tu favor (porque lo vas a tocar, si no tendrás que aprender jaja). Por otro lado usamos RabbitMQ para suscribirnos a colas y recibir mensajes en tiempo real, si no has oído hablar de el no te preocupes, ya lo descubrirás!
+También tenemos una parte de las funcionalidades desarrolladas en **PHP**, asique si aparte de Java tienes conocimientos en PHP, un punto a tu favor (porque lo vas a tocar, si no tendrás que aprender jaja). Por otro lado usamos **RabbitMQ** para suscribirnos a colas y recibir mensajes en tiempo real, si no has oído hablar de el no te preocupes, ya lo descubrirás!
 
-Tendrás la oportunidad de diseñar nuevas API’s, trabajar con WebSockets, mejorar el rendimiento de servicios existentes, mejorar tus habilidades de frontend con Vue y mucho más. 
+Tendrás la oportunidad de diseñar nuevas **API’s**, trabajar con **WebSockets**, mejorar el rendimiento de servicios existentes, mejorar tus habilidades de frontend con Vue y mucho más. 
 
-Además de todo esto la empresa se encuentra en un proceso de evolución y refactorización importante. 
+Además de todo esto la empresa se encuentra en un proceso de **evolución y refactorización** importante. 
 
 Queremos mejorar lo que ya tenemos y estamos metidos en el fango! jaja
 - Migración del frontend de un proyecto entero a Vue.js
-- Creación de nuevos proyectos usando Laravel en el backend.
-- Creación de nuevos proyectos usando Node.js con Express y GraphQL.
-- Desarrollo de apps móviles con Flutter.
+- Creación de nuevos proyectos usando **Laravel** en el backend.
+- Creación de nuevos proyectos usando **Node.js** con Express y GraphQL.
+- Desarrollo de apps móviles con **Flutter**.
 - Proyectos de Machine Learning con Visión Artificial. 
 
-En muchos proyectos ya contamos con Docker para la instalación del entorno de trabajo, queremos evitar problemas de compatibilidades y versiones, pero aún nos quedan unos cuantos!
+En muchos proyectos ya contamos con **Docker** para la instalación del entorno de trabajo, queremos evitar problemas de compatibilidades y versiones, pero aún nos quedan unos cuantos!
 
-Usamos Git para el control de versiones y GitLab como entorno de Integración Continua.
+Usamos **Git** para el control de versiones y **GitLab** como entorno de Integración Continua.
 
-Si esto no fuese poco, estamos empezando a implementar metodologías ágiles de trabajo como Scrum. Queremos organizarnos mejor, ser más productivos y mejorar la calidad del producto.
+Si esto no fuese poco, estamos empezando a implementar metodologías ágiles de trabajo como **Scrum**. Queremos organizarnos mejor, ser más productivos y mejorar la calidad del producto.
 
-Estamos tratando de definir un sistema organizativo robusto, que funcione con sprints. Con despliegues diarios (entornos de desarrollo), metas claras y demos presentables.
+Estamos tratando de definir un sistema organizativo robusto, que funcione con **sprints**. Con despliegues diarios (entornos de desarrollo), metas claras y demos presentables.
+
+![100 cafess](https://media.giphy.com/media/6HmMUapXmdwDS/giphy.gif)
 
 ## ¿Qué pedimos?
-1. Que tengas conocimientos de programación en JAVA y PHP. El primero es obligatorio, el segundo si no lo conoces al menos debes estar dispuesto a aprenderlo :D… y si dominas otras cosas como Go o Rust te hacemos la OLA!
+1. Que tengas conocimientos de programación en **JAVA y PHP**. El primero es obligatorio, el segundo si no lo conoces al menos debes estar dispuesto a aprenderlo :D… y si dominas otras cosas como **Go o Rust** te hacemos la OLA!
 2. Que tengas habilidades y conocimientos de BBDD relacionales.
-3. Actitud positiva
-4. Pasión por la programación.
+3. Actitud **positiva**
+4. **Pasión** por la programación.
+
 Si ademas de lo anterior tienes conocimientos en algo de lo siguiente pues de lujo:
 
 - Experiencia en metodologías como TDD.
@@ -46,6 +50,8 @@ Si ademas de lo anterior tienes conocimientos en algo de lo siguiente pues de lu
 - Bases de datos NoSQL ( Redis, ElasticSearch)
 - Sistemas de colas ( RabbitMQ )
 - Experiencia desarrollando tests.
+
+![Neeerd](https://media.giphy.com/media/phGElmSM4P0sg/giphy.gif)
 
 ## ¿Qué ofrecemos?
 - Salario entre 16k y 20k bruto anual.
