@@ -38,6 +38,7 @@ Estamos tratando de definir un sistema organizativo robusto, que funcione con **
 
 ## ¿Qué pedimos?
 1. Que tengas conocimientos de programación en **JAVA y PHP**. El primero es obligatorio, el segundo si no lo conoces al menos debes estar dispuesto a aprenderlo :D… y si dominas otras cosas como **Go o Rust** te hacemos la OLA!
+3. Haber trabajado con algún framework con **MVC** o tener capacidad de aprender rápido.
 2. Que tengas habilidades y conocimientos de BBDD relacionales.
 3. Actitud **positiva**
 4. **Pasión** por la programación.
