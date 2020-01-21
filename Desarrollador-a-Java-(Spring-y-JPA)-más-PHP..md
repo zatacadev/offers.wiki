@@ -17,14 +17,14 @@ También tenemos una parte de las funcionalidades desarrolladas en **PHP**, asiq
 
 Tendrás la oportunidad de diseñar nuevas **API’s**, trabajar con **WebSockets**, mejorar el rendimiento de servicios existentes, mejorar tus habilidades de frontend con Vue y mucho más. 
 
-Además de todo esto la empresa se encuentra en un proceso de **evolución y refactorización** importante. 
+Además de todo esto la empresa se encuentra sumergida en un proceso de cambios **tecnológicos y migraciones**!
 
 Queremos mejorar lo que ya tenemos y estamos metidos en el fango! jaja
 - Migración del frontend de un proyecto entero a Vue.js
 - Creación de nuevos proyectos usando **Laravel** en el backend.
-- Creación de nuevos proyectos usando **Node.js** con Express y GraphQL.
+- Creación de nuevos proyectos usando **Node.js** con Express y **GraphQL**.
 - Desarrollo de apps móviles con **Flutter**.
-- Proyectos de Machine Learning con Visión Artificial. 
+- Proyectos de **Machine Learning** relacionados con Visión Artificial y Traiding. 
 
 En muchos proyectos ya contamos con **Docker** para la instalación del entorno de trabajo, queremos evitar problemas de compatibilidades y versiones, pero aún nos quedan unos cuantos!
 
@@ -51,11 +51,11 @@ Si ademas de lo anterior tienes conocimientos en algo de lo siguiente pues de lu
 - Sistemas de colas ( RabbitMQ )
 - Experiencia desarrollando **tests**.
 
-No son necesarios estudios mínimos, buscamos gente que le apasione la programación, disfrute con su trabajo y pueda demostrar sus capacidades en el mundo del desarrollo de software. 
+No son necesarios **estudios mínimos**, buscamos gente que le **apasione** la programación, disfrute con su trabajo y pueda demostrar sus **capacidades** en el mundo del desarrollo de software. 
 
 Queremos seguir mejorando la forma en la que hacemos las cosas, y para ello necesitamos que cada trabajador aporte su granito de arena.
 
-!Estamos en busca de la auto gestión y la excelencia!
+!Estamos en busca de la **auto gestión** y la **excelencia**!
 
 ![Neeerd](https://media.giphy.com/media/phGElmSM4P0sg/giphy.gif)
 
@@ -68,7 +68,7 @@ Queremos seguir mejorando la forma en la que hacemos las cosas, y para ello nece
 - Cursos y formación.
 
 ## ¿Dónde lo harás?
-Tenemos nuestras oficinas en la Calle Vendimia N6, 03320 Torrellano. Olvidate de los problemas de aparcamiento. Y si eres de usar el transporte público tanto la parada de autobús como la de tren están a menos de 5 minutos de la oficina.
+Tenemos nuestras oficinas en la Calle Vendimia 6, 03320 Torrellano. Olvídate de los **problemas de aparcamiento**. Y si eres de usar el transporte **público** tanto la parada de autobús como la de tren están a menos de **5 minutos** de la oficina.
 
 ![Oficinaa](https://alicanteplaza.es/public/Image/2020/1/zataca_forCrop.jpg)
 
