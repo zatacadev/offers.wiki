@@ -1,6 +1,6 @@
 ## # ¿Quienes somos?
 Somos una empresa ilicitana de **desarrollo de software** fundada en el año 2014.
-Comenzamos siendo 3 personas en una pequeña oficina en Torrellano (Elche). Poco a poco hemos ido creciendo durante estos 5 años hasta día de hoy que contamos con un equipo multidisplinar de **25 personas**, lo que nos ha obligado a mudarnos a unas instalaciones más grandes y bonitas.
+Comenzamos siendo 3 personas en una pequeña oficina en Torrellano (Elche). Poco a poco hemos ido creciendo durante estos **5 años** hasta día de hoy que contamos con un equipo multidisplinar de **25 personas**, lo que nos ha obligado a mudarnos a unas instalaciones más grandes y bonitas.
 
 Nuestro crecimiento ha sido progresivo, pero este último año 2019 ha sido el que más incorporaciones ha tenido. Estamos creciendo a buen ritmo y queremos seguir haciéndolo, pero para nosotros es muy importante mantener el **equilibrio y el buen ambiente en la oficina**. Nos gustan las personas con **actitud positiva**, que no tienen miedo a los **nuevos retos** y que están dispuestos a aportar su conocimiento y ayudar a sus compañeros cuando se lía en **producción** 😂😂😂 
 
@@ -44,21 +44,27 @@ Estamos tratando de definir un sistema organizativo robusto, que funcione con **
 
 Si ademas de lo anterior tienes conocimientos en algo de lo siguiente pues de lujo:
 
-- Experiencia en metodologías como TDD.
-- Patrones de diseño y refactorización.
+- Experiencia en metodologías como **TDD**.
+- Patrones de **diseño y refactorización**.
 - Conocimientos en webservices, API’s.
-- Bases de datos NoSQL ( Redis, ElasticSearch)
+- Bases de datos **NoSQL** ( Redis, ElasticSearch)
 - Sistemas de colas ( RabbitMQ )
-- Experiencia desarrollando tests.
+- Experiencia desarrollando **tests**.
+
+No son necesarios estudios mínimos, buscamos gente que le apasione la programación, disfrute con su trabajo y pueda demostrar sus capacidades en el mundo del desarrollo de software. 
+
+Queremos seguir mejorando la forma en la que hacemos las cosas, y para ello necesitamos que cada trabajador aporte su granito de arena.
+
+!Estamos en busca de la auto gestión y la excelencia!
 
 ![Neeerd](https://media.giphy.com/media/phGElmSM4P0sg/giphy.gif)
 
 ## ¿Qué ofrecemos?
-- Salario entre 16k y 20k bruto anual.
-- Horario de entrada flexible.
+- Salario entre **16k y 20k** bruto anual.
+- Horario de entrada **flexible**.
 - Jornada intensiva de 7,5h al día de L -V (ej: 08:00 – 15:30, 07:30 – 15:00, 07:00 – 14:30)
 - Jornada intensiva de 7,5h al día de L- J con teletrabajo los Viernes.
-- Jornada 4 días de Lunes a Jueves. (ej: L-M-M: 07:30 – 17:00 | Jue. 07:30 – 16:30)
+- **Jornada 4 días** de Lunes a Jueves. (ej: L-M-M: 07:30 – 17:00 | Jue. 07:30 – 16:30)
 - Cursos y formación.
 
 ## ¿Dónde lo harás?
@@ -67,11 +73,11 @@ Tenemos nuestras oficinas en la Calle Vendimia N6, 03320 Torrellano. Olvidate de
 ![Oficinaa](https://alicanteplaza.es/public/Image/2020/1/zataca_forCrop.jpg)
 
 ## ¿Con quién lo harás?
-Somos un equipo de unas 25 personas, con un ambiente increíble… Te presento algunos de tus compañeros :D
+Somos un equipo de unas 25 personas, con un ambiente increíble… Te presento algunos de tus **compañeros** :D
 
 ![Equipo!](https://i.imgur.com/7mVZZei.jpg)
 
 ## ¿Cómo envío mi CV?
 
-Puedes enviar un correo electrónico a izhar.sanz@zataca.com, o a través del Linkedin de la empresa: https://www.linkedin.com/company/zataca-systems-s-l/
+Puedes enviar un correo electrónico a **izhar.sanz@zataca.com**, o a través del Linkedin de la empresa: https://www.linkedin.com/company/zataca-systems-s-l/
 
