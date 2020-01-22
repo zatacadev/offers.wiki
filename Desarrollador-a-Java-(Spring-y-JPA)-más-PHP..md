@@ -80,5 +80,5 @@ Somos un equipo de unas 25 personas, con un ambiente increíble… Te presento a
 
 ## ¿Cómo envío mi CV?
 
-Puedes enviar un correo electrónico a **izhar.sanz@zataca.com**, o a través del Linkedin de la empresa: https://www.linkedin.com/company/zataca-systems-s-l/
+Puedes enviar un correo electrónico a **info@zataca.com**, o a través del Linkedin de la empresa: https://www.linkedin.com/company/zataca-systems-s-l/
 
