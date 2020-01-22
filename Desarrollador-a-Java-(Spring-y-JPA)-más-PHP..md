@@ -30,7 +30,7 @@ En muchos proyectos ya contamos con **Docker** para la instalación del entorno 
 
 Usamos **Git** para el control de versiones y **GitLab** como entorno de Integración Continua.
 
-Si esto no fuese poco, estamos empezando a implementar metodologías ágiles de trabajo como **Scrum**. Queremos organizarnos mejor, ser más productivos y mejorar la calidad del producto.
+Por si esto no fuese poco, estamos empezando a implementar metodologías ágiles de trabajo como **Scrum**. Queremos organizarnos mejor, ser más productivos y mejorar la calidad del producto.
 
 Estamos tratando de definir un sistema organizativo robusto, que funcione con **sprints**. Con despliegues diarios (entornos de desarrollo), metas claras y demos presentables.
 
@@ -43,7 +43,7 @@ Estamos tratando de definir un sistema organizativo robusto, que funcione con **
 3. Actitud **positiva**
 4. **Pasión** por la programación.
 
-Si ademas de lo anterior tienes conocimientos en algo de lo siguiente pues de lujo:
+Si ademas de lo anterior tienes conocimientos en algo de lo siguiente, pues de lujo:
 
 - Experiencia en metodologías como **TDD**.
 - Patrones de **diseño y refactorización**.
@@ -52,9 +52,9 @@ Si ademas de lo anterior tienes conocimientos en algo de lo siguiente pues de lu
 - Sistemas de colas ( RabbitMQ )
 - Experiencia desarrollando **tests**.
 
-No son necesarios **estudios mínimos**, buscamos gente que le **apasione** la programación, disfrute con su trabajo y pueda demostrar sus **capacidades** en el mundo del desarrollo de software. 
+No son necesarios **estudios mínimos**, buscamos gente a la que le **apasione** la programación, disfrute con su trabajo y pueda demostrar sus **capacidades** en el mundo del desarrollo de software. 
 
-Queremos seguir mejorando la forma en la que hacemos las cosas, y para ello necesitamos que cada trabajador aporte su granito de arena.
+Queremos seguir mejorando la forma en la que hacemos las cosas y para ello necesitamos que cada trabajador aporte su granito de arena.
 
 Estamos en busca de la **auto gestión** y la **excelencia**
 
@@ -63,9 +63,9 @@ Estamos en busca de la **auto gestión** y la **excelencia**
 ## ¿Qué ofrecemos?
 - Salario entre **16k y 20k** bruto anual.
 - Horario de entrada **flexible**.
-- Jornada intensiva de 7,5h al día de L -V (ej: 08:00 – 15:30, 07:30 – 15:00, 07:00 – 14:30)
+- Jornada intensiva de 7,5h al día de L -V (ej: 08:00 – 15:30h, 07:30 – 15:00h, 07:00 – 14:30h)
 - Jornada intensiva de 7,5h al día de L- J con teletrabajo los Viernes.
-- **Jornada 4 días** de Lunes a Jueves. (ej: L-M-M: 07:30 – 17:00 | Jue. 07:30 – 16:30)
+- **Jornada de 4 días** de Lunes a Jueves. (ej: L-M-M: 07:30 – 17:00h | Jue. 07:30 – 16:30h)
 - Cursos y formación.
 
 ## ¿Dónde lo harás?
