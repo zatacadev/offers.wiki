@@ -2,7 +2,7 @@
 Somos una empresa ilicitana de **desarrollo de software** fundada en el año 2014.
 Comenzamos siendo 3 personas en una pequeña oficina en Torrellano (Elche). Poco a poco hemos ido creciendo durante estos **5 años** hasta día de hoy que contamos con un equipo multidisplinar de **25 personas**, lo que nos ha obligado a mudarnos a unas instalaciones más grandes y bonitas.
 
-Nuestro crecimiento ha sido progresivoT pero este último año ha sido en el que más incorporaciones ha tenido. Estamos creciendo a buen ritmo y queremos seguir haciéndolo pero para nosotros es muy importante mantener el **equilibrio y el buen ambiente en la oficina**. Nos gustan las personas con **actitud positiva**, que no tienen miedo a los **nuevos retos** y que están dispuestos a aportar su conocimiento y ayudar a sus compañeros cuando se lía en **producción** 😂😂😂 
+Nuestro crecimiento ha sido progresivo pero este último año ha sido en el que más incorporaciones ha tenido. Estamos creciendo a buen ritmo y queremos seguir haciéndolo pero para nosotros es muy importante mantener el **equilibrio y el buen ambiente en la oficina**. Nos gustan las personas con **actitud positiva**, que no tienen miedo a los **nuevos retos** y que están dispuestos a aportar su conocimiento y ayudar a sus compañeros cuando se lía en **producción** 😂😂😂 
 
 Principalmente nos centramos en el desarrollo de productos propios, aunque en algunas ocasiones ofrecemos **consultoría** para algunas empresas externas. 
 
