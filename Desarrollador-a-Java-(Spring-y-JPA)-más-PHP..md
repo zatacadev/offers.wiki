@@ -2,7 +2,7 @@
 Somos una empresa ilicitana de **desarrollo de software** fundada en el año 2014.
 Comenzamos siendo 3 personas en una pequeña oficina en Torrellano (Elche). Poco a poco hemos ido creciendo durante estos **5 años** hasta día de hoy que contamos con un equipo multidisplinar de **25 personas**, lo que nos ha obligado a mudarnos a unas instalaciones más grandes y bonitas.
 
-Nuestro crecimiento ha sido progresivo, pero este último año 2019 ha sido el que más incorporaciones ha tenido. Estamos creciendo a buen ritmo y queremos seguir haciéndolo, pero para nosotros es muy importante mantener el **equilibrio y el buen ambiente en la oficina**. Nos gustan las personas con **actitud positiva**, que no tienen miedo a los **nuevos retos** y que están dispuestos a aportar su conocimiento y ayudar a sus compañeros cuando se lía en **producción** 😂😂😂 
+Nuestro crecimiento ha sido progresivo, pero este último año ha sido en el que más incorporaciones ha tenido. Estamos creciendo a buen ritmo y queremos seguir haciéndolo pero para nosotros es muy importante mantener el **equilibrio y el buen ambiente en la oficina**. Nos gustan las personas con **actitud positiva**, que no tienen miedo a los **nuevos retos** y que están dispuestos a aportar su conocimiento y ayudar a sus compañeros cuando se lía en **producción** 😂😂😂 
 
 Principalmente nos centramos en el desarrollo de productos propios, aunque en algunas ocasiones ofrecemos **consultoría** para algunas empresas externas. 
 
@@ -11,22 +11,22 @@ Principalmente nos centramos en el desarrollo de productos propios, aunque en al
 
 El foco del día a día estará puesto en el **desarrollo y mantenimiento** de nuevas funcionalidades, y la resolución de problemas en equipo. 
 
-El proyecto dónde estarás se encarga de gestionar las operaciones en el Mercado Continuo de la Electricidad para un importante número de empresas. El proyecto se basa en un backend con **Spring + JPA**, un frontend en **Vue.js** y BBDD en **PostgreSQL**.
+El proyecto del que formarás parte se encarga de gestionar las operaciones en el Mercado Continuo de la Electricidad para un importante número de empresas. El proyecto se basa en un backend con **Spring + JPA**, un frontend en **Vue.js** y BBDD en **PostgreSQL**.
 
-También tenemos una parte de las funcionalidades desarrolladas en **PHP**, asique si aparte de Java tienes conocimientos en PHP, un punto a tu favor (porque lo vas a tocar, si no tendrás que aprender jaja). Por otro lado usamos **RabbitMQ** para suscribirnos a colas y recibir mensajes en tiempo real, si no has oído hablar de el no te preocupes, ya lo descubrirás!
+También tenemos una parte de las funcionalidades desarrolladas en **PHP**, así que si además de Java tienes conocimientos en PHP, un punto a tu favor (porque lo vas a tocar, si no, tendrás que aprender jaja). Por otro lado usamos **RabbitMQ** para suscribirnos a colas y recibir mensajes en tiempo real, si no has oído hablar de él no te preocupes, ¡ya lo descubrirás!
 
-Tendrás la oportunidad de diseñar nuevas **API’s**, trabajar con **WebSockets**, mejorar el rendimiento de servicios existentes, mejorar tus habilidades de frontend con Vue y mucho más. 
+Tendrás la oportunidad de diseñar nuevas **API’s**, trabajar con **WebSockets**, incrementar el rendimiento de servicios existentes, mejorar tus habilidades de frontend con Vue y mucho más. 
 
 Además de todo esto la empresa se encuentra sumergida en un proceso de cambios **tecnológicos y migraciones**!
 
-Queremos mejorar lo que ya tenemos y estamos metidos en el fango! jaja
+Queremos mejorar lo que ya tenemos y ¡estamos metidos en el fango! jaja
 - Migración del frontend de un proyecto entero a Vue.js
 - Creación de nuevos proyectos usando **Laravel** en el backend.
 - Creación de nuevos proyectos usando **Node.js** con Express y **GraphQL**.
 - Desarrollo de apps móviles con **Flutter**.
 - Proyectos de **Machine Learning** relacionados con Visión Artificial y Traiding. 
 
-En muchos proyectos ya contamos con **Docker** para la instalación del entorno de trabajo, queremos evitar problemas de compatibilidades y versiones, pero aún nos quedan unos cuantos!
+En muchos proyectos ya contamos con **Docker** para la instalación del entorno de trabajo, queremos evitar problemas de compatibilidades y versiones, pero aún nos quedan unos cuantos.
 
 Usamos **Git** para el control de versiones y **GitLab** como entorno de Integración Continua.
 
