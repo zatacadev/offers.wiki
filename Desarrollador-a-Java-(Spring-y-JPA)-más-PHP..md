@@ -24,7 +24,7 @@ Queremos mejorar lo que ya tenemos y ¡estamos metidos en el fango! jaja
 - Creación de nuevos proyectos usando **Laravel** en el backend.
 - Creación de nuevos proyectos usando **Node.js** con Express y **GraphQL**.
 - Desarrollo de apps móviles con **Flutter**.
-- Proyectos de **Machine Learning** relacionados con Visión Artificial y Traiding. 
+- Proyectos de **Machine Learning** relacionados con Visión Artificial y Trading. 
 
 En muchos proyectos ya contamos con **Docker** para la instalación del entorno de trabajo, queremos evitar problemas de compatibilidades y versiones, pero aún nos quedan unos cuantos.
 
