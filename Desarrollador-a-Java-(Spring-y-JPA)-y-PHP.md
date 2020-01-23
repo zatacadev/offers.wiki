@@ -54,7 +54,7 @@ Si ademas de lo anterior tienes conocimientos en algo de lo siguiente, pues de l
 
 No son necesarios **estudios mínimos**, buscamos gente a la que le **apasione** la programación, disfrute con su trabajo y pueda demostrar sus **capacidades** en el mundo del desarrollo de software. 
 
-Queremos seguir mejorando la forma en la que hacemos las cosas y para ello necesitamos que cada trabajador aporte su granito de arena.
+Queremos seguir mejorando la forma en la que hacemos las cosas y para ello necesitamos que cada miembro aporte su granito de arena.
 
 Estamos en busca de la **auto gestión** y la **excelencia**
 
